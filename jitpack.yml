@@ -1,0 +1,14 @@
+# JitPack configuration for NebulaGUI-API
+# This file configures how JitPack builds the project
+
+# Use JDK 17
+jdk:
+  - openjdk17
+
+# Build commands
+install:
+  - mvn clean install -DskipTests
+
+# Before install (optional)
+before_install:
+  - sdk install java 17.0.1-open
