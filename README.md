@@ -277,7 +277,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 - **Issues**: [GitHub Issues](https://github.com/Marcify/NebulaGUI-API/issues)
-- **Discord**: [Join our Discord](https://discord.gg/your-discord)
+- **Discord**: [Join our Discord](https://discord.gg/uptfrBbCX4)
 
 ## Credits
 
